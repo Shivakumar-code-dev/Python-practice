@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 PROTECTION SCRIPT -->
+<script>
+if(!sessionStorage.getItem("loggedIn")){
+    window.location.href = "role.html";
+}
+</script>
+
+<div class="sidebar">
+    <div class="logo">Placement<span>Pro</span></div>
+
+    <div class="section-title">OVERVIEW</div>
+    <a href="dashboard.html" class="nav-item active">⚡ Dashboard</a>
+    <a href="drive.html" class="nav-item">🏢 Drive Manager</a>
+
+    <div class="section-title">STUDENTS</div>
+    <a href="students.html" class="nav-item">👥 Student Profiles</a>
+    <a href="tracker.html" class="nav-item">📊 App Tracker</a>
+    <a href="resume.html" class="nav-item">📄 Resume Wizard</a>
+
+    <div class="section-title">NETWORK</div>
+    <a href="alumni.html" class="nav-item">🎓 Alumni Connect</a>
+    <a href="market.html" class="nav-item">📈 Market Intel</a>
+    <a href="bot.html" class="nav-item">🤖 PlacementBot</a>
+
+    <div class="profile">
+        <div class="profile-circle">TP</div>
+        <div>
+            <div>TPO Admin</div>
+            <small style="color:#9ca3af;">Placement Officer</small>
+        </div>
+    </div>
+
+    <!-- 🔓 Logout Button -->
+    <button onclick="logout()" style="
+        margin:20px;
+        padding:10px;
+        border:none;
+        border-radius:8px;
+        background:#ef4444;
+        color:white;
+        cursor:pointer;
+    ">
+        Logout
+    </button>
+</div>
+
+<div class="main">
+    <h1>Dashboard</h1>
+    <p>Welcome Admin 👋</p>
+</div>
+
+<script>
+function logout(){
+    sessionStorage.removeItem("loggedIn");
+    sessionStorage.removeItem("roleSelected");
+    window.location.href = "role.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profiles</title>
+<link rel="stylesheet" href="style.css">
+<script src="students.js" defer></script>
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">Placement<span>Pro</span></div>
+
+    <div class="section-title">OVERVIEW</div>
+    <a href="dashboard.html" class="nav-item">⚡ Dashboard</a>
+    <a href="drive.html" class="nav-item">🏢 Drive Manager</a>
+
+    <div class="section-title">STUDENTS</div>
+    <a href="students.html" class="nav-item active">👥 Student Profiles</a>
+    <a href="tracker.html" class="nav-item">📊 App Tracker</a>
+    <a href="resume.html" class="nav-item">📄 Resume Wizard</a>
+
+    <div class="section-title">NETWORK</div>
+    <a href="alumni.html" class="nav-item">🎓 Alumni Connect</a>
+    <a href="market.html" class="nav-item">📈 Market Intel</a>
+    <a href="bot.html" class="nav-item">🤖 PlacementBot</a>
+
+    <div class="profile">
+        <div class="profile-circle">TP</div>
+        <div>
+            <div>TPO Admin</div>
+            <small style="color:#9ca3af;">Placement Officer</small>
+        </div>
+    </div>
+</div>
+
+<div class="main">
+    <h1>Student Profiles</h1>
+
+    <div class="student-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>USN</th>
+                    <th>Branch</th>
+                    <th>CGPA</th>
+                    <th>Backlogs</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="studentBody"></tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
